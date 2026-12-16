@@ -15,20 +15,13 @@ Requires a working `ruby` command on the system.
 
 ## Usage
 
-    ~> goto [<pattern>+]
-
-How `goto` actually filters your `HOME` directory listings
-is by the following Ruby Regexp:
-
-    pattern = ARGV.map{ it.gsub(".", "[.]") }.join(".*")
-    regexp  = %r(#{pattern}/$)
+    ~> goto [<basename>+]
 
 The shortest length path of the filtered list is picked.
-If any of the patterns contains a dot, hidden directories will be included.
-
-If given a single pattern that can be interpreted as
+If any of the `basename`s starts with a dot, hidden directories will be included.
+If the first given `basename` can be interpreted as
 an environment variable set to an existing path,
-it'll `goto` that path.
+it'll search through that path.
 
 # License
 

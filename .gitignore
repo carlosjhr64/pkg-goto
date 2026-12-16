@@ -1,0 +1,9 @@
+/TODO.*
+*.swp
+/pkg/*.gem
+/tags
+tmp/*
+!tmp/README.md
+/.cache
+/.config
+/wiki
